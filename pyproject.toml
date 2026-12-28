@@ -3,8 +3,8 @@ name = "template"
 version = "0.1.0"
 description = "A general purpose machine learning project template."
 readme = "README.md"
-authors = [{ name = "Will Rice", email = "wrice20@gmail.com" }]
 requires-python = ">=3.13"
+authors = [{ name = "Will Rice", email = "wrice20@gmail.com" }]
 dependencies = [
   "git-python>=1.1.2",
   "lightning>=2.6.6",
@@ -22,26 +22,26 @@ dependencies = [
   "wandb>=0.32.0",
 ]
 
+[project.scripts]
+train = "template.scripts.train:main"
+
 [build-system]
 requires = ["uv_build>=0.14.0"]
 build-backend = "uv_build"
-
-[tool.uv.build-backend]
-module-name = ["template"]
-
-[tool.uv.sources]
-git-python = { git = "https://github.com/pynickle/git-python.git" }
-
-[tool.ruff.lint.isort]
-known-first-party = ["template"]
 
 [tool.ruff.lint]
 select = ["C", "E", "F", "I", "W", "D", "N", "B", "PTH", "ANN"]
 ignore = ["D107"]
 exclude = [".venv"]
 
+[tool.ruff.lint.isort]
+known-first-party = ["template"]
+
 [tool.ruff.lint.pydocstyle]
 convention = "google"
 
-[project.scripts]
-train = "template.scripts.train:main"
+[tool.uv.build-backend]
+module-name = ["template"]
+
+[tool.uv.sources]
+git-python = { git = "https://github.com/pynickle/git-python.git" }

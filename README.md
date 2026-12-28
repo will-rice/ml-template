@@ -42,6 +42,7 @@ When creating a new project from this template:
 
 1. Clone or fork this repository
 2. Rename the `src/template` directory to your project name:
+
    ```bash
    mv src/template src/your_project_name
    ```
