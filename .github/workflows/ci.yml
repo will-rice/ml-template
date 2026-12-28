@@ -31,9 +31,6 @@ jobs:
         with:
           node-version: "lts/*"
 
-      - name: Install prettier and toml plugin
-        run: npm install prettier prettier-plugin-toml
-
       - name: Install uv
         run: |
           curl -LsSf https://astral.sh/uv/install.sh | sh

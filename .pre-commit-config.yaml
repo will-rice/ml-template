@@ -14,10 +14,15 @@ repos:
       - id: trailing-whitespace
       - id: check-merge-conflict
       - id: requirements-txt-fixer
-  - repo: https://github.com/will-rice/prettier-pre-commit
-    rev: v1.0.10
+  - repo: https://github.com/biomejs/pre-commit
+    rev: v2.6.12
     hooks:
-      - id: prettier-format
+      - id: biome-format
+  - repo: https://github.com/tombi-toml/tombi-pre-commit
+    rev: v1.12.10
+    hooks:
+      - id: tombi-format
+        exclude: ^uv\.lock$
   - repo: local
     hooks:
       - id: ruff-format
