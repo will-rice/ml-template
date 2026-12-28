@@ -30,7 +30,7 @@ requires = ["uv_build>=0.14.0"]
 build-backend = "uv_build"
 
 [tool.ruff.lint]
-select = ["C", "E", "F", "I", "W", "D", "N", "B", "PTH", "ANN"]
+select = ["C", "E", "F", "I", "W", "D", "N", "B", "PTH", "ANN", "ASYNC", "BLE", "DTZ", "LOG", "PGH", "PLE", "PLW", "RUF"]
 ignore = ["D107"]
 exclude = [".venv"]
 
